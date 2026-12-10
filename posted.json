@@ -190,5 +190,14 @@
     "style": "D",
     "status": "scheduled-in-meta",
     "scheduledAt": "2026-12-10T06:46:48.465Z"
+  },
+  {
+    "date": "2027-01-07",
+    "n": 22,
+    "id": "marc-benson-1",
+    "name": "Marc B.",
+    "style": "C",
+    "status": "scheduled-in-meta",
+    "scheduledAt": "2026-12-10T06:46:50.082Z"
   }
 ]
